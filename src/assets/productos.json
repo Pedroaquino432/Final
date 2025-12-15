@@ -1,0 +1,44 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Acustica",
+      "descripcion": "Guitarra profesional importada",
+      "precio": 2000,
+      "avatar": "/src/assets/Imagenes/Acustica.jpg",
+      "categoria": "musica",
+      "stock": 15,
+      "detalles": "Materiales de alta calidad sonora"
+    },
+    {
+      "id": 2,
+      "nombre": "Espanola",
+      "descripcion": "Construida por Luthier de Espana",
+      "precio": 2500,
+      "avatar": "/src/assets/Imagenes/Espanola.jpg",
+      "categoria": "musicar",
+      "stock": 10,
+      "detalles": "Tapa de abeto y trastes de alpaca"
+    },
+    {
+      "id": 3,
+      "nombre": "Electro Acustica",
+      "descripcion": "Apta para conciertos",
+      "precio": 3500,
+      "avatar":"/src/assets/Imagenes/Guitarra electro.jpg",
+      "categoria": "musica",
+      "stock": 8,
+      "detalles": "Cuenta con altos controles de fabricacion"
+    },
+    {
+      "id": 4,
+      "nombre": "Guitarras Casa Taylor",
+      "descripcion": "Amplia experiencia en guitarras de concierto",
+      "precio": 4500,
+      "avatar": "/src/assets/Imagenes/Guitarras Taylor.jpg",
+      "categoria": "musica",
+      "stock": 12,
+      "detalles": "Muy apreciadas en todo el mundo"
+    }
+  ]
+}
